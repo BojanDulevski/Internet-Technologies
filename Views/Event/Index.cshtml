@@ -1,0 +1,27 @@
+﻿@model IEnumerable<ConsoleApp1.Models.Event>
+
+<div class="container mt-5">
+    <h1 class="text-primary mb-4">Moi Sportski Nastani</h1>
+    
+    <table class="table table-striped table-hover shadow-sm">
+        <thead class="table-dark">
+        <tr>
+            <th>ID</th>
+            <th>Ime na Nastan</th>
+            <th>Lokacija</th>
+            <th>Datum</th>
+        </tr>
+        </thead>
+        <tbody>
+        @foreach (var n in Model)
+        {
+            <tr>
+                <td>@n.Id</td>
+                <td><strong>@n.Name</strong></td>
+                <td>@n.Location</td>
+                <td>@n.Date.ToString("dd.MM.yyyy")</td>
+            </tr>
+        }
+        </tbody>
+    </table>
+</div>
